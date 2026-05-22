@@ -1,3 +1,5 @@
 # GenAI for Metaverse Engineering — Rapid Review
 
-Artefatos públicos da Rapid Review (SBES 2026).
+- `data-analysis.ipynb`: Jupypter notebook to analysis and generating charts
+- `data-extraction`: final papers data
+- `papers.xlsx`: all metadata and screening
